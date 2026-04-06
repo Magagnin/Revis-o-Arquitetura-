@@ -1,0 +1,96 @@
+Introdução à tecnologia deos computadores: 
+    Arquitetura de computadores: Refere aos atributos vísiveis para os programadosres, aqueles que tem um impacto direto na execução lógica de um programa.
+    Organização dos computadores: Se refere as unidades e suas interconnexoes que realizam as esppecificações arquitetônicas. Inclui detalhamento de hardware como sinais de controle, interfaz=ces de memória e tecnologia utlizadas para implementar processador.
+
+Hardware Dedicado vs Microcódigo: 
+    Hardware Dedicado: Hardware dedicado é como uma máquina feita para uma única função: ele executa tarefas específicas (como multiplicações) de forma extremamente rápida e eficiente, mas não serve para muitas outras coisas.
+    Microcódigo: funciona como um conjunto de instruções internas do processador que permite realizar várias tarefas diferentes, sendo mais flexível, porém um pouco mais lento.
+
+Por que estudar Arquitetura e Organização: 
+    Otimização: Programadores podem escrever códigos eficientes e mais rápidos.
+    Desenvolvimento: Essencial para os engenheiros que projetom novos dispositivos. Ex: processadores, memória e periféricos;
+    Resolução: entender a qruitetura e a organização auxilia a resolver a diagnosticar e resolver problemas de desempenho e de compartibilidade.
+    Inovação: Criação de novas tecnologias.
+    Fundamentação: entender auxilia a resolver problemas de desempenho e de compartibilidade.
+
+Início da Computação: 
+    Ábaco: um dos primeiros dispositivos de cálculo, desenvolvido em 2400 a.C na MEsopotâmia. Primeiro intrumento  de cálculo da história, utilizado para realizar operações matemáticas.
+    Máquina de Antikythera: foi criada por volta de 100 a.C. na Grécia Antiga e é considerada o primeiro computador mecânico. Funcionava com um sistema de engrenagens de bronze para prever eventos astronômicos, como eclipses e fases da Lua. Foi encontrada em um naufrágio e revelou um nível de tecnologia muito avançado para a época. Além disso, marcou o início dos dispositivos computacionais analógicos.
+    Máquina Analítica: idealizada por Charles Babbage em 1837 considerado o primeiro projeto de computador para uso geral.
+
+Componentes da Arquitetura Von Neumann:
+    Unidade central de processamento (CPU): Na CPU inclui a unidade lógica aritmética (ALUs) e a unidade de controle (UC).
+    Memória principal: Responsável por armazenar os dados e as instruções.
+    Sistema de entrada/saída (E/S): Responsável por permitir a comunicação com o mundo externo.
+    Barramentos: Responsável pelas conexões que permitem a comunicação entre os componentes.
+
+Geração de Computadores
+    1ª Geração (1940–1956)
+    Computadores com válvulas eletrônicas, muito grandes, caros e que esquentavam muito. Ex: ENIAC.
+    2ª Geração (1956–1963)
+    Uso de transistores, menores, mais rápidos e mais confiáveis que as válvulas.
+    3ª Geração (1964–1971)
+    Surgem os circuitos integrados (chips), aumentando a velocidade e diminuindo o tamanho.
+    4ª Geração (1971–hoje)
+    Uso de microprocessadores, surgem os computadores pessoais (PCs), mais acessíveis e populares.
+    5ª Geração (atual/futuro)
+    Foco em inteligência artificial, computação avançada, aprendizado de máquina e maior automação.
+
+O que são MIPS e FLOPS:
+    MIPS: é a quantidade de intruções que uma CPU consegue executar por segundo. Útil para avaliar velocidade.
+    FLOPS: é a capacidade de executar operações matemáticas como pontos flutuantes, somas, multiplicações utilizando numeros reais.
+
+Componentes Chaves: 
+    CPU (processador), que executa as instruções; 
+    Memória RAM, que armazena dados temporários; 
+    Armazenamento (HD/SSD), que guarda dados permanentemente; 
+    Placa-mãe, que conecta todos os componentes; 
+    GPU (placa de vídeo), responsável pelos gráficos; 
+    Fonte alimentação, que fornece energia ao sistema.
+
+Bits e Bytes: A linguagem dos computadores: podem estar ligada ou desligada, operam em linguagem binária.
+    Bits: Menor unidade de infromação que um computador pode alcançar, é a base de toda a informação digital. Bit utiliza dois estados 0 para desligado(false) ou 1 para ligado(true).
+    Bytes: É um grupo de 8 bits e representa a unidade basica de endereça,mento de memoria podem ser representados por letras, numeros e simbolos 
+
+Bits e Bytes (essencial)
+    1 Byte (B) = 8 bits (b)
+    1 KB = 1024 Bytes
+    1 MB = 1024 KB
+    1 GB = 1024 MB
+    1 TB = 1024 GB
+
+Conversão importante (pegadinha de prova)
+bits (b) ≠ Bytes (B)
+Para converter:
+bits → Bytes: divide por 8
+Bytes → bits: multiplica por 8
+
+Exemplo de multiplicação por 1024
+
+👉 Converter 3 MB para KB
+
+Sabemos que:
+1 MB = 1024 KB
+
+Então:
+
+3 × 1024 = 3072 KB
+
+✅ Resultado: 3 MB = 3072 KB
+
+📌 Outro exemplo
+
+👉 Converter 5 GB para MB
+
+Sabemos que:
+1 GB = 1024 MB
+
+Então:
+
+5 × 1024 = 5120 MB
+
+✅ Resultado: 5 GB = 5120 MB
+
+
+
+    
